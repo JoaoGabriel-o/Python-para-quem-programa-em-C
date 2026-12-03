@@ -68,10 +68,5 @@ A proposta não é apenas armazenar códigos, mas construir um histórico da min
 Ao longo dos estudos, pretendo avançar dos fundamentos da linguagem para conceitos que servirão como base para aplicações em:
 
 - 🤖 Machine Learning
-- 🧠 Inteligência Artificial
-- 📊 Ciência de Dados
+- 📊 Banco de Dados
 - 🗄️ Engenharia de Dados
-
----
-
-### 🌱 Aprender. Praticar. Construir.
